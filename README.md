@@ -2,7 +2,7 @@
 
 Collection de 73 livres numériques en français, à lire et à télécharger gratuitement : santé, technologie, environnement et société.
 
-Auteur : **Michaël Bégin**, fondateur de [unebio.com](https://unebio.com) et [santemieux.com](https://santemieux.com).
+Auteur : **Michaël Bégin**, fondateur de [unebio.com](https://unebio.com) , créateur de [unesante.com](https://unesante.com) et [santemieux.com](https://santemieux.com).
 
 ## Comment télécharger
 
